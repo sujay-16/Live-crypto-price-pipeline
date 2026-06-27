@@ -63,7 +63,7 @@ Live-crypto-price-pipeline/
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/sujay-16/crypto-pipeline.git
+git clone https://github.com/sujay-16/Live-crypto-price-pipeline.git
 cd Live-crypto-price-pipeline
 ```
 
